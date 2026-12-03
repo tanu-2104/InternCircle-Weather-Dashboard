@@ -1,0 +1,68 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weatherly | Live Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="#" class="logo">Weather<span>ly.</span></a>
+        <p>LIVE WEATHER DASHBOARD</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <p class="eyebrow">WEATHER AT A GLANCE</p>
+            <h1>Discover your weather.</h1>
+            <p>Get real-time weather updates and a five-day forecast.</p>
+        </section>
+
+        <section class="search-section">
+            <form id="form">
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter city name..."
+                    autocomplete="off"
+                    aria-label="City name"
+                >
+                <button type="submit" id="searchButton">
+                    Search
+                </button>
+            </form>
+
+            <p id="status" role="status" aria-live="polite">
+                Search for a city to see its weather.
+            </p>
+        </section>
+
+        <section id="weatherContent" class="weather-content" hidden>
+
+            <div id="currentWeather" class="current-card">
+                <!-- Current weather appears here -->
+            </div>
+
+            <section class="forecast-section">
+                <h2>5-Day Forecast</h2>
+                <div id="forecast" class="forecast-grid">
+                    <!-- Forecast cards appear here -->
+                </div>
+            </section>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Weather data provided by Open-Meteo</p>
+        <p>Made by Tajmin Shikalgar © 2026</p>
+    </footer>
+
+</body>
+</html>
